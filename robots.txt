@@ -1,0 +1,16 @@
+User-Agent: GPTBot
+User-Agent: ClaudeBot
+User-Agent: Google-Extended
+User-Agent: Applebot-Extended
+User-Agent: meta-externalagent
+User-Agent: Amazonbot
+User-Agent: MistralAI-Training
+User-Agent: CCBot
+User-Agent: Bytespider
+User-Agent: __usage_ai-training
+Disallow: /
+
+User-Agent: *
+Allow: /
+
+Sitemap: https://nonoleekr.github.io/portfolio/sitemap.xml
